@@ -1,0 +1,15 @@
+# envrionment file
+.env
+
+# serialized model files
+*.pkl
+
+# venv folder
+.venv
+venv/
+env/
+ENV/
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
